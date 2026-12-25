@@ -4,7 +4,7 @@
 
 Mayfest Productions is a student-run organization at Northwestern University that organizes Dillo Day, the largest student-run music festival in the nation. Our team works year-round to bring an unforgettable day of music, art, and community to the Northwestern campus. In addition to Dillo Day, we also host various other events throughout the year, showcasing Northwestern's diverse arts and music scenes.
 
-This GitHub organization is maintained by the current Mayfest Technology Director: [Ethan Pineda](https://www.linkedin.com/in/ethanpineda/)
+This GitHub organization is maintained by the current Mayfest Technology Directors: [Isaiah Hashimoto](https://isaiahhashimoto.com) and [Lidiann Spears](https://www.linkedin.com/in/lidiannspearsguerra/)
 
 ### What You Can Find Here 🔍🔍
 
